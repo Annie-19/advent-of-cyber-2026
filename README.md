@@ -1,8 +1,6 @@
 # advent-of-cyber-2026
-My hands-on learning journey through TryHackMe Advent of Cyber 2026, documenting daily challenges, practical exercises, tools, techniques and cybersecurity lessons.
-# 💜 TryHackMe Advent of Cyber 2026
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber-red?style=for-the-badge&logo=tryhackme](https://img.shields.io/badge/TryHackMe-Advent%20of%20Cyber-red?style=for-the-badge\&logo=tryhackme)" />   \<img src="[https://img.shields.io/badge/Year-2026-purple?style=for-the-badge](https://img.shields.io/badge/Year-2026-purple?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Status-In%20Progress-success?style=for-the-badge](https://img.shields.io/badge/Status-In%20Progress-success?style=for-the-badge)" /> \</p>
+#  TryHackMe Advent of Cyber 2026
 
 ## 👩🏽‍💻 About This Repository
 
